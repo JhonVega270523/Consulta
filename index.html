@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rastreador de Ubicación</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>📍 Rastreador de Ubicación</h1>
+            <p class="description">Esta página te permitirá compartir tu ubicación de forma segura.</p>
+            
+            <div class="status" id="status">
+                <p>Haz clic en "Compartir Ubicación" para comenzar</p>
+            </div>
+            
+            <div class="location-info" id="locationInfo" style="display: none;">
+                <h3>📍 Tu ubicación:</h3>
+                <p><strong>Latitud:</strong> <span id="latitude"></span></p>
+                <p><strong>Longitud:</strong> <span id="longitude"></span></p>
+                <p><strong>Precisión:</strong> <span id="accuracy"></span> metros</p>
+                <p><strong>Dirección:</strong> <span id="address"></span></p>
+                <p><strong>Fecha y hora:</strong> <span id="timestamp"></span></p>
+            </div>
+            
+            <div class="buttons">
+                <button id="getLocationBtn" class="btn btn-primary">
+                    📍 Compartir Ubicación
+                </button>
+                
+                <div class="send-options" id="sendOptions" style="display: none;">
+                    <h3>Enviar ubicación por:</h3>
+                    <button id="sendEmailBtn" class="btn btn-email">
+                        📧 Enviar por Email
+                    </button>
+                    <button id="sendWhatsAppBtn" class="btn btn-whatsapp">
+                        💬 Enviar por WhatsApp
+                    </button>
+                </div>
+            </div>
+            
+            <div class="privacy-notice">
+                <p><small>🔒 Tu privacidad es importante. Esta ubicación solo se compartirá con el destinatario autorizado.</small></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
